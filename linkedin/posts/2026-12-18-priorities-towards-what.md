@@ -7,7 +7,7 @@
 - Characters: 1040
 - Image: `images/2026-12-09/productflo-linkedin-priorities-towards-what.png`
 - Alt text: A Q1 priorities list ranked by RICE score, with sticky notes asking 'priority... towards what outcome?' and quoting 'I just feel SSO matters - VP, 4:58pm'. Headline: First? Sure. Towards what?
-- Buffer post ID: (see playbook)
+- Buffer post ID: 6b19158c3ea3c8f9dc38bdf8
 
 ## Post text
 

@@ -7,7 +7,7 @@
 - Characters: 917
 - Image: `images/2026-12-09/productflo-linkedin-brainstorm-missing-questions.png`
 - Alt text: A wall of colourful idea sticky notes such as AI meal planner, gamify streaks and dark mode, with three dashed question cards: who's missing from this, what if the happy path fails, what does it depend on. Headline: 37 ideas. 0 questions.
-- Buffer post ID: (see playbook)
+- Buffer post ID: 6b19158d3df816a45e4fbf85
 
 ## Post text
 

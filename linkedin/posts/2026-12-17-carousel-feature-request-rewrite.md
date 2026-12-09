@@ -8,7 +8,7 @@
 - Document (PDF carousel): `images/2026-12-09/productflo-linkedin-carousel-feature-request-rewrite.pdf`
 - Document title: Rewrite any feature request in 5 steps
 - Slides: `images/2026-12-09/carousel-feature-request-rewrite/`
-- Buffer post ID: (see playbook)
+- Buffer post ID: 6b19158c3ea3c8f9dc38bdb9
 
 ## Post text
 

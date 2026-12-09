@@ -7,7 +7,7 @@
 - Characters: 1044
 - Image: `images/2026-12-09/productflo-linkedin-beautiful-wrong-problem.png`
 - Alt text: A polished filter panel with 12 filter options, Apply and Save view buttons, next to sticky notes: the user just needs the 3 things that need action today, but the brief said filtering. Headline: Beautiful solution. Wrong problem.
-- Buffer post ID: (see playbook)
+- Buffer post ID: 6b19158baeb8ca34c2e5e92b
 
 ## Post text
 

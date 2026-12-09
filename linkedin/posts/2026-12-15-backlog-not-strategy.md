@@ -7,7 +7,7 @@
 - Characters: 995
 - Image: `images/2026-12-09/productflo-linkedin-backlog-not-strategy.png`
 - Alt text: A backlog of 247 items where every item is marked P1, with a sticky note saying 'everything is P1', next to a Strategy.doc whose three fields are question marks: who we serve, outcome this quarter, what we won't do. Headline: A tidy backlog is not a strategy.
-- Buffer post ID: (see playbook)
+- Buffer post ID: 6b19158b96abc2fa6e8185e0
 
 ## Post text
 

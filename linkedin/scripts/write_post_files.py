@@ -96,7 +96,7 @@ Which planning doc does your team write most and read least? 👇
 → productflo.ai
 
 #ProductManagement #ProductPlanning #Startups #AITools'''),
- dict(date="2026-12-15", day="Tue", slug="backlog-not-strategy", bank=18, type="Industry take", persona="SaaS teams, enterprise PMs",
+ dict(date="2026-12-15", day="Tue", slug="backlog-not-strategy", buffer="6b19158b96abc2fa6e8185e0", bank=18, type="Industry take", persona="SaaS teams, enterprise PMs",
   image=IMG+"productflo-linkedin-backlog-not-strategy.png",
   alt="A backlog of 247 items where every item is marked P1, with a sticky note saying 'everything is P1', next to a Strategy.doc whose three fields are question marks: who we serve, outcome this quarter, what we won't do. Headline: A tidy backlog is not a strategy.",
   text='''Unpopular opinion: a well-groomed backlog can hide a missing strategy.
@@ -128,7 +128,7 @@ What's the hardest "no" your team has had to say this year? 👇
 productflo.ai
 
 #ProductStrategy #ProductManagement #Prioritization #Roadmap'''),
- dict(date="2026-12-16", day="Wed", slug="beautiful-wrong-problem", bank=56, type="Tip", persona="UX designers, design agencies",
+ dict(date="2026-12-16", day="Wed", slug="beautiful-wrong-problem", buffer="6b19158baeb8ca34c2e5e92b", bank=56, type="Tip", persona="UX designers, design agencies",
   image=IMG+"productflo-linkedin-beautiful-wrong-problem.png",
   alt="A polished filter panel with 12 filter options, Apply and Save view buttons, next to sticky notes: the user just needs the 3 things that need action today, but the brief said filtering. Headline: Beautiful solution. Wrong problem.",
   text='''The filter panel was gorgeous.
@@ -158,7 +158,7 @@ Designers: when did you last push back on the brief itself? 👇
 Get the problem right first → productflo.ai
 
 #UXDesign #ProductDesign #DesignThinking #AgencyLife'''),
- dict(date="2026-12-17", day="Thu", slug="carousel-feature-request-rewrite", bank=43, type="Tip (carousel)", persona="PMs, designers, career pivoters",
+ dict(date="2026-12-17", day="Thu", slug="carousel-feature-request-rewrite", buffer="6b19158c3ea3c8f9dc38bdb9", bank=43, type="Tip (carousel)", persona="PMs, designers, career pivoters",
   document=IMG+"productflo-linkedin-carousel-feature-request-rewrite.pdf", doc_title="Rewrite any feature request in 5 steps",
   text='''"We need a dashboard."
 
@@ -186,7 +186,7 @@ Can you describe the need without naming the feature? 👇
 Save this for your next planning session, and try the full flow at productflo.ai
 
 #ProductManagement #ProblemFraming #ProductThinking #CareerSwitch'''),
- dict(date="2026-12-18", day="Fri", slug="priorities-towards-what", bank=49, type="Industry take", persona="Product leaders, enterprise PMs",
+ dict(date="2026-12-18", day="Fri", slug="priorities-towards-what", buffer="6b19158c3ea3c8f9dc38bdf8", bank=49, type="Industry take", persona="Product leaders, enterprise PMs",
   image=IMG+"productflo-linkedin-priorities-towards-what.png",
   alt="A Q1 priorities list ranked by RICE score, with sticky notes asking 'priority... towards what outcome?' and quoting 'I just feel SSO matters - VP, 4:58pm'. Headline: First? Sure. Towards what?",
   text='''Most priority lists answer "what's first?"
@@ -216,7 +216,7 @@ Which outcome gives your current priority list its logic? 👇
 productflo.ai
 
 #ProductManagement #Prioritization #ProductStrategy #ProductLeadership'''),
- dict(date="2026-12-21", day="Mon", slug="brainstorm-missing-questions", bank=103, type="Promotion", persona="Startup founders, students, career pivoters",
+ dict(date="2026-12-21", day="Mon", slug="brainstorm-missing-questions", buffer="6b19158d3df816a45e4fbf85", bank=103, type="Promotion", persona="Startup founders, students, career pivoters",
   image=IMG+"productflo-linkedin-brainstorm-missing-questions.png",
   alt="A wall of colourful idea sticky notes such as AI meal planner, gamify streaks and dark mode, with three dashed question cards: who's missing from this, what if the happy path fails, what does it depend on. Headline: 37 ideas. 0 questions.",
   text='''Most brainstorms end with a wall of sticky notes.
