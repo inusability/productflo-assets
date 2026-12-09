@@ -3,8 +3,8 @@
 - Video: `videos/reels/p05-idea-to-execution-glass-reel.mp4`
 - Audio: yes
 - Caption characters: 511
-- Scheduled: (not yet)
-- Buffer post ID: (not yet)
+- Published: 9 Dec 2026, 3:37 PM IST — https://www.instagram.com/reel/DguU08xIOOX/
+- Buffer post ID: 6b192815eaf211e0c9404920 (cover frame at 29 s)
 
 ## Caption
 
