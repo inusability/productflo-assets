@@ -1,7 +1,7 @@
 # Instagram Reel p02 — Promo
 
-- Video: `videos/reels/p02-what-are-you-working-on.mp4`
-- Audio: none (silent)
+- Video: `videos/reels/p02-five-stage-one-conversation.mp4`
+- Audio: yes
 - Caption characters: 424
 - Scheduled: (not yet)
 - Buffer post ID: (not yet)

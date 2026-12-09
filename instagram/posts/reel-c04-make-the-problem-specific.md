@@ -3,7 +3,7 @@
 - Video: `videos/reels/c04-make-the-problem-specific.mp4`
 - Audio: yes
 - Caption characters: 470
-- Scheduled: (not yet)
+- Scheduled: ON HOLD — on-screen captions misspell the brand as "Product Flow"; needs a re-export
 - Buffer post ID: (not yet)
 
 ## Caption

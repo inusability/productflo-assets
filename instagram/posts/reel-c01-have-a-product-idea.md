@@ -3,7 +3,7 @@
 - Video: `videos/reels/c01-have-a-product-idea.mp4`
 - Audio: yes
 - Caption characters: 451
-- Scheduled: (not yet)
+- Scheduled: ON HOLD — on-screen captions misspell the brand as "Product Flow"; needs a re-export
 - Buffer post ID: (not yet)
 
 ## Caption
