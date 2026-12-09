@@ -3,8 +3,8 @@
 - Video: `videos/reels/c02-your-idea-needs-a-next-step.mp4`
 - Audio: yes
 - Caption characters: 463
-- Scheduled: (not yet)
-- Buffer post ID: (not yet)
+- Scheduled: Wed 16 Dec 2026, 7:30 PM IST
+- Buffer post ID: 6b195055ceb57c9fba4cce88
 
 ## Caption
 

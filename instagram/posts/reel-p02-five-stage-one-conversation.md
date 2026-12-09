@@ -3,8 +3,8 @@
 - Video: `videos/reels/p02-five-stage-one-conversation.mp4`
 - Audio: yes
 - Caption characters: 424
-- Scheduled: (not yet)
-- Buffer post ID: (not yet)
+- Scheduled: Sat 19 Dec 2026, 11:00 AM IST
+- Buffer post ID: 6b195056ceb57c9fba4ccf07
 
 ## Caption
 
