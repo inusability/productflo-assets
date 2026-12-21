@@ -8,7 +8,7 @@
 - Image: `images/2026-12-21/productflo-linkedin-make-it-intuitive.png`
 - Alt text: A design file named Approvals_v6_FINAL_final.fig next to a client message sent Friday 5:47 PM: 'Love the direction! Can we just make it more intuitive?' Sticky notes reply: intuitive... for doing what? And what if they get it wrong? Headline: Make it intuitive. For which task?
 - First comment: Try ProductFlo.ai free → https://productflo.ai/?utm_source=linkedin&utm_medium=social&utm_campaign=organic-2027h1
-- Buffer post ID: TBD
+- Buffer post ID: 6b28b56cf2c012c1b7a69472
 
 ## Post text
 

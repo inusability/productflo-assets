@@ -8,7 +8,7 @@
 - Image: `images/2026-12-21/productflo-linkedin-assumption-cost-grows.png`
 - Alt text: A whiteboard from week 1 with one yellow sticky note, 'customers pay per seat', and a handwritten note 'peel off anytime'. Next to it, labelled '6 months later', four locked cards: billing logic, permissions model, pricing page, 3 customer contracts. Headline: Cheap on a sticky. Costly in production.
 - First comment: Try ProductFlo.ai free → https://productflo.ai/?utm_source=linkedin&utm_medium=social&utm_campaign=organic-2027h1
-- Buffer post ID: TBD
+- Buffer post ID: 6b28b56de5e3a1422b4ea7ed
 
 ## Post text
 

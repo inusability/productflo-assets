@@ -10,7 +10,7 @@
 - Slides: `images/2026-12-21/carousel-assumption-to-question/`
 - Document description: 9-slide carousel. Hook: 'People leave because setup takes too long' is a guess, not a finding. Steps: write it down word for word; find the moment people stop; ask what they're trying to do there; find another explanation; decide what evidence would tell them apart. Before/after example and a CTA for productflo.ai.
 - First comment: Try ProductFlo.ai free → https://productflo.ai/?utm_source=linkedin&utm_medium=social&utm_campaign=organic-2027h1
-- Buffer post ID: TBD
+- Buffer post ID: 6b28b56d544619e16060d2c1
 
 ## Post text
 

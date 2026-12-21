@@ -8,7 +8,7 @@
 - Image: `images/2026-12-21/productflo-linkedin-blocked-ticket-unmade-decision.png`
 - Alt text: A ticket card APPR-214 'Approval flow: reject & resubmit' marked BLOCKED for 9 days, with its estimate and due date crossed out twice. Comments: Dev: still waiting on a decision on rejections. PM: can we add another dev to speed it up? Dev: it's not a capacity thing. Sticky notes ask: who can approve this? Can it be undone? What if it's rejected halfway? Headline: Not a slow team. An unmade decision.
 - First comment: Try ProductFlo.ai free → https://productflo.ai/?utm_source=linkedin&utm_medium=social&utm_campaign=organic-2027h1
-- Buffer post ID: TBD
+- Buffer post ID: 6b28b5571ade8fa540e88328
 
 ## Post text
 

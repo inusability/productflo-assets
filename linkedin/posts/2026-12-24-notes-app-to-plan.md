@@ -8,7 +8,7 @@
 - Image: `images/2026-12-21/productflo-linkedin-notes-app-to-plan.png`
 - Alt text: A phone notes list with half-written entries: 'app idea??', 'onboarding thing (fix??)', 'B2B version of this', 'pricing?? figure out', 'rename app (again)'. An arrow points to the ProductFlo.ai flow: 1 Ideate, 2 Brainstorm, 3 Summarise, 4 Select Template, 5 Generate, with a 'free plan' sticky note. Headline: From notes app to a real plan.
 - First comment: Try ProductFlo.ai free → https://productflo.ai/?utm_source=linkedin&utm_medium=social&utm_campaign=organic-2027h1
-- Buffer post ID: TBD
+- Buffer post ID: 6b28b56cf2c012c1b7a69474
 
 ## Post text
 
