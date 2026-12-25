@@ -8,7 +8,7 @@
 - Image: `images/2026-12-25/productflo-linkedin-find-the-disagreement.png`
 - Alt text: A calendar for the next two weeks with four recurring meetings: Alignment: Project Atlas, Atlas alignment (cont.), Atlas sync re-align, Atlas alignment v4. Beside it, a card titled 'Answer separately, in writing': 1. What problem, for whom? 2. What evidence? 3. Which trade-off won't you make? Sticky notes: 'oh. Different problems.', 'Sales: deals', 'Support: tickets'. Headline: Skip meeting #5. Find the disagreement.
 - First comment: Try ProductFlo.ai free → https://productflo.ai/?utm_source=linkedin&utm_medium=social&utm_campaign=organic-2027h1
-- Buffer post ID: TBD
+- Buffer post ID: 6b2e611f73b72b98a4aa903f
 
 ## Post text
 

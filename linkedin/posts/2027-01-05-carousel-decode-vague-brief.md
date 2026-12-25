@@ -10,7 +10,7 @@
 - Slides: `images/2026-12-25/carousel-decode-vague-brief/`
 - Document description: 9-slide carousel. Hook: 'Make reporting easier' is 5 words and 3 different projects. The trap: ops lead, finance and accounts each mean something different. Steps: underline the vague words; ask who does the task and why; find where it gets hard; split it into separate problems; get one picked before you sketch. Before/after example and a CTA for productflo.ai.
 - First comment: Try ProductFlo.ai free → https://productflo.ai/?utm_source=linkedin&utm_medium=social&utm_campaign=organic-2027h1
-- Buffer post ID: TBD
+- Buffer post ID: 6b2e61203b7750b7ea8ab16f
 
 ## Post text
 

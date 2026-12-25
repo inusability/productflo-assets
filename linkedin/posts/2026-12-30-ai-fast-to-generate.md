@@ -8,7 +8,7 @@
 - Image: `images/2026-12-25/productflo-linkedin-ai-fast-to-generate.png`
 - Alt text: A demo card for 'write a product brief' with a badge 'Generated in 0:11'. Below it, a timeline of the whole path to a usable answer: Gather inputs, a tiny Gen segment, Review, and Fix the wrong section, captioned 'that user need is made up'. Sticky notes: 'the demo only timed this bit' and 'fast to generate is not fast to use'. Headline: Fast to generate. Slow to use.
 - First comment: Try ProductFlo.ai free → https://productflo.ai/?utm_source=linkedin&utm_medium=social&utm_campaign=organic-2027h1
-- Buffer post ID: TBD
+- Buffer post ID: 6b2e611f6a8dfd2bf7c3eba3
 
 ## Post text
 

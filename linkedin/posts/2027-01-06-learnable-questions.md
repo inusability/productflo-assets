@@ -8,7 +8,7 @@
 - Image: `images/2026-12-25/productflo-linkedin-learnable-questions.png`
 - Alt text: A notes app page titled 'Questions the senior PM asks' with a checklist: Who is this actually for? What if the approver is on leave? What would make us stop? What happens when it fails? Is this one different? Why? Sticky notes: 'not talent. a habit.', 'try them on my own work', 'steal these'. Headline: Their secret? Learnable questions.
 - First comment: Try ProductFlo.ai free → https://productflo.ai/?utm_source=linkedin&utm_medium=social&utm_campaign=organic-2027h1
-- Buffer post ID: TBD
+- Buffer post ID: 6b2e61216a8dfd2bf7c3ec30
 
 ## Post text
 

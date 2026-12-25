@@ -8,7 +8,7 @@
 - Image: `images/2026-12-25/productflo-linkedin-one-idea-three-products.png`
 - Alt text: A yellow sticky note reading 'a tool for freelancers' with an arrow to three cards: Designer chasing estimate approvals, Consultant tracking client sign-offs, Writer following up unpaid invoices. A handwritten note asks 'which freelancer? which task?'. On the right, the ProductFlo.ai flow: 1 Ideate, 2 Brainstorm (highlighted), 3 Summarise, 4 Select Template, 5 Generate, with a 'free plan' sticky. Headline: One idea. Three products.
 - First comment: Try ProductFlo.ai free → https://productflo.ai/?utm_source=linkedin&utm_medium=social&utm_campaign=organic-2027h1
-- Buffer post ID: TBD
+- Buffer post ID: 6b2e61206a8dfd2bf7c3ec2d
 
 ## Post text
 
