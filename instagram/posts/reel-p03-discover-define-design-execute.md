@@ -3,8 +3,8 @@
 - Video: `videos/reels/p03-discover-define-design-execute.mp4`
 - Audio: yes
 - Caption characters: 479
-- Scheduled: (not yet)
-- Buffer post ID: (not yet)
+- Scheduled: Sat 2 Jan 2027, 8:30 PM IST
+- Buffer post ID: 6b2e7fa82b0a871074d83a50
 
 ## Caption
 
