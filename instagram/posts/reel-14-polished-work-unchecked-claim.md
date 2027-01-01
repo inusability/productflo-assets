@@ -4,8 +4,8 @@
 - Series number in video: 14
 - Audio: yes
 - Caption characters: 457
-- Scheduled: (not yet)
-- Buffer post ID: (not yet)
+- Scheduled: Fri 8 Jan 2027, 7:30 PM IST
+- Buffer post ID: `6b37bdb357624d7ef7c9cbc9`
 
 ## Caption
 

@@ -3,8 +3,8 @@
 - Video: `videos/reels/c05-before-screen-set-the-context.mp4`
 - Audio: yes
 - Caption characters: 428
-- Scheduled: (not yet)
-- Buffer post ID: (not yet)
+- Scheduled: Wed 6 Jan 2027, 7:30 PM IST
+- Buffer post ID: `6b37bdb35491fab350307ae7`
 
 ## Caption
 

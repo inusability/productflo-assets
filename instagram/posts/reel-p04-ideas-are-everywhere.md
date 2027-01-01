@@ -3,8 +3,8 @@
 - Video: `videos/reels/p04-ideas-are-everywhere.mp4`
 - Audio: yes
 - Caption characters: 488
-- Scheduled: (not yet)
-- Buffer post ID: (not yet)
+- Scheduled: Sat 9 Jan 2027, 8:30 PM IST
+- Buffer post ID: `6b37bdb385d68a419c3ef50a`
 
 ## Caption
 
