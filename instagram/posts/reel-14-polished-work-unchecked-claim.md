@@ -23,6 +23,6 @@ Watch for words like "always", "proven" and "guaranteed". A possibility is not a
 Review before you act. Keep the claim honest.
 
 🔗 Link in bio → productflo.ai
-💾 Save this for your next AI draft.
+📤 Send this to the person who reviews your AI drafts.
 
 #aitools #productmanagement #ai #criticalthinking #productflo
